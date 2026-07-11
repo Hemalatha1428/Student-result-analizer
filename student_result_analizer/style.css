@@ -1,0 +1,18 @@
+body{
+    background-color:#f5f7fa;
+}
+
+h1{
+    color:#0E76A8;
+    text-align:center;
+}
+
+.stButton>button{
+    background:#0E76A8;
+    color:white;
+    border-radius:8px;
+}
+
+.css-18e3th9{
+    padding-top:2rem;
+}
